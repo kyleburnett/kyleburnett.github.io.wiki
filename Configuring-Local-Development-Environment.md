@@ -14,3 +14,11 @@ Jekyll requires Ruby and Ruby Gems. Mac comes with a ruby version but the operat
    ```
 
 # Step 2: Install Ruby Version
+
+Navigate to the project directory, install the most recent, stable version of Ruby.
+
+```
+$ rbenv local 2.5.0
+```
+
+A file called `.ruby-version` will be added to the current directory. Add this to the project's `.gitignore` file.
