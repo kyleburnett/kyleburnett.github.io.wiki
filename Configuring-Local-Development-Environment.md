@@ -22,3 +22,30 @@ $ rbenv local 2.5.0
 ```
 
 A file called `.ruby-version` will be added to the current directory. Add this to the project's `.gitignore` file.
+
+# Step 3: Install `bundler`
+
+```
+$ gem install bundler
+```
+
+# Step 4: Install Jekyll Using `bundler`
+
+Create a Gemfile in the project directory with the following contents
+
+```
+source 'https://rubygems.org'
+gem 'github-pages', group: :jekyll_plugins
+```
+
+```
+$ bundle install
+```
+
+# Step 5: Server Jekyll Site
+
+Run the following command.
+
+```
+$ bundle exec jekyll serve
+```
